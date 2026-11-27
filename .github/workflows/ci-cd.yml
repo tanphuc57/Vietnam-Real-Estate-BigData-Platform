@@ -1,0 +1,41 @@
+name: VN PropTech AI Platform CI/CD
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify AI Service syntax
+        run: python -m py_compile ai_service/main.py
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install and verify Node.js Backend
+        run: |
+          cd backend
+          npm install --no-audit --no-fund
+          node --check server.js
+
+      - name: Install and build React Frontend
+        run: |
+          cd frontend
+          npm install --no-audit --no-fund
+          npm run build
