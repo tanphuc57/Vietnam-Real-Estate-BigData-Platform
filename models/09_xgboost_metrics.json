@@ -1,0 +1,16 @@
+{
+  "model": "9. XGBoost Regressor (CUDA, best_iter=1998)",
+  "overall": {
+    "MAE_Ty": 4.359,
+    "RMSE_Ty": 21.138,
+    "R2": 0.6812,
+    "MdAPE_Pct": 15.88
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.537,
+    "RMSE_Ty": 15.942,
+    "R2": 0.4528,
+    "MdAPE_Pct": 19.07
+  },
+  "train_seconds": 52.9
+}

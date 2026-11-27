@@ -1,0 +1,16 @@
+{
+  "model": "1. Hierarchical Median Baseline",
+  "overall": {
+    "MAE_Ty": 5.223,
+    "RMSE_Ty": 25.367,
+    "R2": 0.5409,
+    "MdAPE_Pct": 19.32
+  },
+  "rare_slice": {
+    "MAE_Ty": 3.102,
+    "RMSE_Ty": 17.096,
+    "R2": 0.3708,
+    "MdAPE_Pct": 20.32
+  },
+  "train_seconds": 4.49
+}

@@ -1,0 +1,16 @@
+{
+  "model": "3. Random Forest (Rare-Balanced)",
+  "overall": {
+    "MAE_Ty": 4.736,
+    "RMSE_Ty": 25.251,
+    "R2": 0.5451,
+    "MdAPE_Pct": 15.95
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.338,
+    "RMSE_Ty": 15.376,
+    "R2": 0.491,
+    "MdAPE_Pct": 16.9
+  },
+  "train_seconds": 271.02
+}

@@ -1,0 +1,29 @@
+﻿# Môi trường ảo & Dependencies
+.venv/
+venv/
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build & Cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+frontend/dist/
+.vite/
+
+# Biến môi trường & Secrets
+.env
+*.local
+
+# Dữ liệu dung lượng lớn & file tạm
+data/raw/
+data/processed/
+data/ml_splits/*.parquet
+*.log
+.DS_Store
+Thumbs.db
+
+# Model nhị phân > 100MB (tái tạo qua notebooks/)
+models/03_random_forest_model.pkl
+models/09_xgboost_model.ubj

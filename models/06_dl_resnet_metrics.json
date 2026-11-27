@@ -1,0 +1,16 @@
+{
+  "model": "6. DL Model 2: Tabular ResNet V2 (Tuned)",
+  "overall": {
+    "MAE_Ty": 4.021,
+    "RMSE_Ty": 19.463,
+    "R2": 0.7297,
+    "MdAPE_Pct": 14.17
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.34,
+    "RMSE_Ty": 15.147,
+    "R2": 0.5061,
+    "MdAPE_Pct": 16.55
+  },
+  "train_seconds": 1106.82
+}

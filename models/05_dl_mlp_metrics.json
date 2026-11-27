@@ -1,0 +1,16 @@
+{
+  "model": "5. DL Model 1: Gated Residual MLP (Tuned)",
+  "overall": {
+    "MAE_Ty": 4.15,
+    "RMSE_Ty": 19.963,
+    "R2": 0.7157,
+    "MdAPE_Pct": 14.27
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.387,
+    "RMSE_Ty": 15.147,
+    "R2": 0.506,
+    "MdAPE_Pct": 16.81
+  },
+  "train_seconds": 991.57
+}

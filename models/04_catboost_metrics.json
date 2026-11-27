@@ -1,0 +1,16 @@
+{
+  "model": "4. CatBoost Regressor (best_iter=1199)",
+  "overall": {
+    "MAE_Ty": 4.48,
+    "RMSE_Ty": 21.309,
+    "R2": 0.676,
+    "MdAPE_Pct": 16.76
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.653,
+    "RMSE_Ty": 16.021,
+    "R2": 0.4474,
+    "MdAPE_Pct": 21.33
+  },
+  "train_seconds": 1396.93
+}

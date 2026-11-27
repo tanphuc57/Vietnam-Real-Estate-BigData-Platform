@@ -1,0 +1,16 @@
+{
+  "model": "8. LightGBM Regressor (best_iter=2500)",
+  "overall": {
+    "MAE_Ty": 3.951,
+    "RMSE_Ty": 19.118,
+    "R2": 0.7392,
+    "MdAPE_Pct": 14.35
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.237,
+    "RMSE_Ty": 14.748,
+    "R2": 0.5317,
+    "MdAPE_Pct": 16.81
+  },
+  "train_seconds": 507.46
+}

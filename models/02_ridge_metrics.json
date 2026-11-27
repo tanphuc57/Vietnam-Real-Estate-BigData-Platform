@@ -1,0 +1,16 @@
+{
+  "model": "2. Ridge Regression (alpha=0.5)",
+  "overall": {
+    "MAE_Ty": 5.013,
+    "RMSE_Ty": 25.547,
+    "R2": 0.5343,
+    "MdAPE_Pct": 18.41
+  },
+  "rare_slice": {
+    "MAE_Ty": 2.826,
+    "RMSE_Ty": 16.343,
+    "R2": 0.4249,
+    "MdAPE_Pct": 22.65
+  },
+  "train_seconds": 399.27
+}
